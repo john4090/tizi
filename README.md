@@ -85,10 +85,6 @@
 
 不同机场提供的订阅协议和客户端要求并不相同。龙猫云、青云梯按参考仓库说明仅支持官方客户端；其他机场也应以官网教程为准，不要下载来源不明的安装包。
 
-## 📚 参考来源
-
-- [yume3210/xingjiabijichang：性价比机场推荐](https://github.com/yume3210/xingjiabijichang)
-- [BigData3733/jichang：机场推荐与实测点评](https://github.com/BigData3733/jichang)
 
 ---
 
