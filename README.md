@@ -22,7 +22,7 @@
 | 云界线 | 19.88 元 / 100G | 中转、专线、Vless | [进入官网](https://shasl.yunjie162.lol/#/?code=Xt0iy4Qa) |
 | 红叶 | 10 元 / 158G | BGP/EIP、中转、Vmess | [进入官网](https://www.紅葉.site/auth/register?code=V9cquaO2) |
 | 龙猫云 | 15 元 / 100G | 全 IPLC 专线 | [进入官网](https://inv06.lmaff01.cc/register?aff=9QZ7Wx1m) |
-| 青云梯 | 25 元 / 150G | 全 IPLC 专线 | [进入官网](https://a22.qytaff01.cc/verify?next=%2Fregister%3Faff%3DymkMqBTU) |
+| 青云梯 | 25 元 / 150G | 全 IPLC 专线 | [进入官网](https://a22.qytaff01.cc/register?aff=ymkMqBTU) |
 
 > 上表价格均为参考仓库收录时的信息，不代表当前实时售价。
 
@@ -61,7 +61,7 @@
 
 ### 5. 青云梯
 
-- **官网**：[地址一](https://a22.qytaff01.cc/verify?next=%2Fregister%3Faff%3DymkMqBTU) · [地址二](https://ivt01.qytaff.cc/register?aff=ymkMqBTU)
+- **官网**：[地址一](https://a22.qytaff01.cc/register?aff=ymkMqBTU) · [地址二](https://ivt01.qytaff.cc/register?aff=ymkMqBTU)
 - **参考套餐**：150G/月 25 元；300G/月 45 元。
 - **线路与客户端**：参考仓库记录为全 IPLC 专线，支持三网优化和智能负载均衡，并提供流媒体解锁；支持官方客户端，不支持第三方客户端。
 - **长期优惠码**：年付以下 85 折 **`qyt85`**；年付以上 8 折 **`qyt80`**。折扣范围与有效期以官网结算页面为准。
